@@ -1,0 +1,108 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+/* Corpo da página */
+body {
+    background: linear-gradient(to bottom right, #f8c6e0, #d3a4f1);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Contêiner central */
+.container {
+    background-color: rgba(255, 255, 255, 0.95);
+    padding: 40px;
+    border-radius: 15px;
+    text-align: center;
+    width: 90%;
+    max-width: 600px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* Logo ou imagem no topo */
+.container img {
+    width: 150px;
+    margin-bottom: 20px;
+    border-radius: 50%;
+    border: 3px solid #d48cf0;
+}
+
+/* Títulos */
+h2, h3 {
+    color: #7a1fa2;
+    margin-bottom: 20px;
+}
+
+/* Formulários */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="number"] {
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #d48cf0;
+}
+
+button {
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    background-color: #d48cf0;
+    color: #fff;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background-color: #7a1fa2;
+}
+
+/* Links como botões */
+a {
+    display: block;
+    margin: 10px 0;
+    text-decoration: none;
+    color: #fff;
+    background-color: #d48cf0;
+    padding: 12px;
+    border-radius: 8px;
+    transition: background 0.3s;
+}
+
+a:hover {
+    background-color: #7a1fa2;
+}
+
+/* Mensagens */
+p {
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+/* Tabela de produtos */
+.product-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.product-item {
+    background-color: #fce4f5;
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid #d48cf0;
+}
